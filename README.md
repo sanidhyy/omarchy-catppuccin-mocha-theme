@@ -12,23 +12,11 @@ omarchy theme install https://github.com/sanidhyy/omarchy-catppuccin-mocha-theme
 
 Or use the menu: **Menu → Install → Style → Theme** → paste the repo URL.
 
-### :lock: Unlock theme (Plymouth)
-
-After installing the theme, you can also apply the matching unlock theme:
-
-```bash
-omarchy plymouth set by theme catppuccin-mocha
-```
-
-Or use the menu: **Menu → Appearance → Unlock**.
-
 ## :camera: Preview
 
 ![Fastfetch • Lazyvim • Cliamp • Cava](./.github/images/preview1.png "Fastfetch • Lazyvim • Cliamp • Cava")
 
 ![Quickshell · VSCode · Foot · Brave](./.github/images/preview2.png "Quickshell · VSCode · Foot · Brave")
-
-![Unlock Preview](./preview-unlock.png "Unlock Preview")
 
 ## :gear: Update / Remove
 
