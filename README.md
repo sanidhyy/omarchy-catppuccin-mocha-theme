@@ -33,7 +33,7 @@ omarchy theme remove catppuccin-mocha # or Menu → Remove → Theme
 ## :page_with_curl: License and Third-Party Notes
 
 - All third-party assets (palettes, tools, wallpapers) retain their original licenses and copyrights.
-- If you are the creator of any wallpaper in the `backgrounds/` folder and would like it removed or credited, please [Contact me](https://sanidhyy.name/#contact "Contact me at my email or through this form.").
+- If you are the creator of any wallpaper in the `backgrounds/` folder and would like it removed or credited, please [Contact me](https://sanidhyy.dev/#contact "Contact me at my email or through this form.").
 
 ## :house: Dotfiles
 
